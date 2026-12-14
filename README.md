@@ -1,12 +1,18 @@
 <img src="./banner-cyber.svg" alt="Kwadwo Appiah Bonsu" width="100%">
  
-```bash
-$ cat about.log
-[INFO] Student @ Accra Technical University
-[INFO] Python runtime: 2+ years
-[SCAN] Focus: threat detection, log analysis, digital forensics
-[TODO] Ship AI models that hunt threats
+```python
+class Kwadwo:
+    school = "Accra Technical University"
+    python_experience = "2+ years"
+    focus = ["threat detection", "log analysis", "digital forensics"]
+ 
+    def mission(self):
+        return "Build AI that hunts threats"
 ```
+ 
+## 🛡️ Mission
+ 
+I'm learning to read what systems are telling us: spotting the odd login, tracing suspicious traffic and writing code that does the repetitive checks for me.
  
 ## 🧰 Toolbox
  
