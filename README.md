@@ -53,9 +53,9 @@ I'm learning to read what systems are telling us: spotting the odd login, tracin
 ## 🤝 Let’s connect
  
 <p align="center">
-  <a href="https://www.linkedin.com/in/appiahbonsu/"><img src="./btn-linkedin.svg" height="52" alt="LinkedIn"></a>
-  <a href="https://github.com/bonsukojo"><img src="./btn-github.svg" height="52" alt="GitHub"></a>
-  <a href="mailto:appiahbonsu1@gmail.com"><img src="./btn-email.svg" height="52" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/appiahbonsu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="40" alt="LinkedIn"></a>
+  <a href="https://github.com/bonsukojo"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="40" alt="GitHub"></a>
+  <a href="mailto:appiahbonsu1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Email"></a>
 </p>
  
 ⭐ *Open to internships, collaborations and mentorship in cybersecurity, digital forensics and AI.*
