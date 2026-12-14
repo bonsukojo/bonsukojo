@@ -1,5 +1,7 @@
 <img src="./banner-cyber.svg" alt="Kwadwo Appiah Bonsu" width="100%">
  
+## 👨‍💻 About Me
+ 
 ```python
 class Kwadwo:
     school = "Accra Technical University"
