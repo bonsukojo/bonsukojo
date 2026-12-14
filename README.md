@@ -8,10 +8,6 @@ $ cat about.log
 [TODO] Ship AI models that hunt threats
 ```
  
-## 🛡️ Mission
- 
-I'm learning to read what systems are telling us: spotting the odd login, tracing suspicious traffic and writing code that does the repetitive checks for me.
- 
 ## 🧰 Toolbox
  
 ### Core
